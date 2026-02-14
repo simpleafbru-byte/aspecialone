@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Valentine's Day ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffd6e8, #fff1f7);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .card {
+      position: relative;
+      background:
+        linear-gradient(to bottom, rgba(0,0,0,0.08) 1px, transparent 1px) 0 38px / 100% 38px,
+        linear-gradient(to right, rgba(200,0,0,0.25) 1px, transparent 1px) 48px 0 / 1px 100%,
+        linear-gradient(to right, rgba(200,0,0,0.12) 1px, transparent 1px) 52px 0 / 1px 100%,
+        #fffdf8;
+      border-radius: 18px;
+      padding: 60px 40px 56px 72px;
+      max-width: 460px;
+      text-align: left;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+      overflow: hidden;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      left: 18px;
+      top: 28px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #bfbfbf;
+      box-shadow: 0 120px 0 #bfbfbf, 0 240px 0 #bfbfbf;
+      opacity: 0.7;
+    }
+
+    .card * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, rgba(255,182,193,0.4), transparent 60%),
+                  radial-gradient(circle at bottom left, rgba(255,105,180,0.35), transparent 60%);
+      z-index: 0;
+    }
+
+    .card * {
+      position: relative;
+      z-index: 1;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.1rem;
+      color: #2c2c2c;
+      margin-bottom: 14px;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      color: #6b6b6b;
+      margin-bottom: 28px;
+    }
+
+    .heart {
+      font-size: 3rem;
+      animation: float 3s ease-in-out infinite;
+      margin: 15px 0;
+    }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.9;
+      color: #2f2f2f;
+      margin-bottom: 26px;
+    }
+
+    .signature {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      color: #2c2c2c;
+      margin-top: 18px;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+      100% { transform: translateY(0); }
+    }
+
+    .sparkle {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: white;
+      border-radius: 50%;
+      opacity: 0.8;
+      animation: sparkle 6s linear infinite;
+    }
+
+    @keyframes sparkle {
+      0% {
+        transform: translateY(0) scale(0.8);
+        opacity: 0;
+      }
+      30% { opacity: 1; }
+      100% {
+        transform: translateY(-120px) scale(1.2);
+        opacity: 0;
+      }
+    }
+
+    .sparkle:nth-child(1) { left: 15%; bottom: 10%; animation-delay: 0s; }
+    .sparkle:nth-child(2) { left: 50%; bottom: 15%; animation-delay: 2s; }
+    .sparkle:nth-child(3) { left: 80%; bottom: 8%; animation-delay: 4s; }
+
+    @media (max-width: 480px) {
+      .card {
+        margin: 20px;
+        padding: 30px 25px;
+      }
+
+      h1 {
+        font-size: 1.9rem;
+      }
+    }
+    .intro {
+      position: relative;
+      background:
+        linear-gradient(to bottom, rgba(0,0,0,0.08) 1px, transparent 1px) 0 38px / 100% 38px,
+        linear-gradient(to right, rgba(200,0,0,0.25) 1px, transparent 1px) 48px 0 / 1px 100%,
+        linear-gradient(to right, rgba(200,0,0,0.12) 1px, transparent 1px) 52px 0 / 1px 100%,
+        #fffdf8;
+      border-radius: 18px;
+      padding: 60px 40px 56px 72px;
+      max-width: 460px;
+      min-height: 320px;
+      text-align: left;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+      animation: fade-in 1s ease;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .intro::before {
+      content: '';
+      position: absolute;
+      left: 18px;
+      top: 28px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #bfbfbf;
+      box-shadow: 0 120px 0 #bfbfbf, 0 240px 0 #bfbfbf;
+      opacity: 0.7;
+    }
+
+    .intro h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: #c9184a;
+      margin-bottom: 15px;
+    }
+
+    .intro p {
+      font-size: 1rem;
+      color: #7a2c3f;
+      margin-bottom: 30px;
+    }
+
+    .intro button {
+      background: linear-gradient(135deg, #ff758f, #ffb3c6);
+      border: none;
+      padding: 12px 28px;
+      border-radius: 999px;
+      color: white;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 10px 20px rgba(255, 105, 180, 0.35);
+    }
+
+    .intro button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 26px rgba(255, 105, 180, 0.45);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .fade-in {
+      animation: fade-in 1s ease forwards;
+    }
+
+    .fade-out {
+      animation: fade-out 0.6s ease forwards;
+    }
+
+    @keyframes fade-in {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fade-out {
+      from { opacity: 1; transform: translateY(0); }
+      to { opacity: 0; transform: translateY(-10px); }
+    }
+
+  .lily-svg {
+      position: fixed;
+      width: 48px;
+      height: 96px;
+      opacity: 0;
+      animation: bloom 1.2s ease forwards;
+      pointer-events: none;
+      z-index: 0; /* stays behind the card */
+    }
+
+    @keyframes bloom {
+      0% { transform: scale(0.4) rotate(-8deg); opacity: 0; }
+      60% { opacity: 1; }
+      100% { transform: scale(1) rotate(0deg); opacity: 0.95; }
+    }
+      60% { opacity: 1; }
+      100% { transform: scale(1) rotate(0deg); opacity: 0.9; }
+    }
+
+</style>
+</head>
+<body>
+  <div class="intro" id="intro">
+    <h2 id="typeTitle" data-text="Hey love 💕"></h2>
+    <p id="typeText" data-text="I made something small… but special."></p>
+    <button onclick="openCard()">Open 💌</button>
+  </div>
+
+  <div class="card hidden" id="card">
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+
+    <h1>Happy Valentine’s Day</h1>
+    <div class="subtitle">Just a little note, made with love</div>
+
+    <div class="heart">💗</div>
+
+    <p>
+      Happy Valentine’s Day, Shian.
+        I just want you to know how grateful I am to have you in my life. You’ve brought so much happiness, warmth, and meaning into my days, often without even realizing it. The little things you do, the way you care, the way you make me smile—everything about you matters to me more than I can explain.
+
+        Being with you has taught me so much about patience, kindness, and love. Even on normal days, you make life feel special just by being there. You make me feel understood, supported, and appreciated, and that’s something I’ll never take for granted.
+
+        Thank you for being yourself, for staying by my side, and for sharing your time and heart with me. I don’t know what the future holds, but I do know that I’m really happy walking through it with you. I hope today reminds you of how loved and important you are—not just today, but every single day.
+
+        Happy Valentine’s Day ❤️ You mean more to me than words can fully say.
+    </p>
+
+    <p class="signature">— Yours, always. Ibelll</p>
+  </div>
+
+  <script>
+    // typewriter effect for intro
+    function typeWriter(el, speed = 60) {
+      const text = el.getAttribute('data-text');
+      let i = 0;
+      el.textContent = '';
+      const timer = setInterval(() => {
+        el.textContent += text.charAt(i);
+        i++;
+        if (i >= text.length) clearInterval(timer);
+      }, speed);
+    }
+
+    window.addEventListener('load', () => {
+      typeWriter(document.getElementById('typeTitle'), 70);
+      setTimeout(() => typeWriter(document.getElementById('typeText'), 45), 700);
+    });
+
+    function openCard() {
+      const intro = document.getElementById('intro');
+      const card = document.getElementById('card');
+
+      intro.classList.add('fade-out');
+      createLilies();
+
+      setTimeout(() => {
+        intro.style.display = 'none';
+        card.classList.remove('hidden');
+        card.classList.add('fade-in');
+      }, 600);
+    }
+
+    function createLilies() {
+      const lilyCount = 14;
+
+      for (let i = 0; i < lilyCount; i++) {
+        const wrapper = document.createElement('div');
+        wrapper.className = 'lily-svg';
+
+        const x = Math.random() * window.innerWidth;
+        const y = Math.random() * window.innerHeight;
+
+        wrapper.style.left = `${x}px`;
+        wrapper.style.top = `${y}px`;
+        wrapper.style.animationDelay = `${Math.random()}s`;
+
+        wrapper.innerHTML = `
+          <svg viewBox="0 0 60 120" xmlns="http://www.w3.org/2000/svg">
+            <path d="M30 40 C28 70, 26 95, 30 120" stroke="#4CAF50" stroke-width="4" fill="none" />
+            <path d="M28 70 C10 65, 8 55, 26 60" fill="#6BCF8E" />
+            <path d="M32 78 C50 75, 52 65, 34 68" fill="#6BCF8E" />
+            <ellipse cx="30" cy="30" rx="10" ry="22" fill="#ffffff" />
+            <ellipse cx="30" cy="30" rx="10" ry="22" fill="#ffffff" transform="rotate(60 30 30)" />
+            <ellipse cx="30" cy="30" rx="10" ry="22" fill="#ffffff" transform="rotate(120 30 30)" />
+            <ellipse cx="30" cy="30" rx="10" ry="22" fill="#ffffff" transform="rotate(180 30 30)" />
+            <ellipse cx="30" cy="30" rx="10" ry="22" fill="#ffffff" transform="rotate(240 30 30)" />
+            <ellipse cx="30" cy="30" rx="10" ry="22" fill="#ffffff" transform="rotate(300 30 30)" />
+            <circle cx="30" cy="30" r="4" fill="#F4C430" />
+          </svg>
+        `;
+
+        document.body.appendChild(wrapper);
+      }
+    }
+  </script>
+</body>
+</html>
